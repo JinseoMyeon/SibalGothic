@@ -26,3 +26,38 @@
 ## ㅊ, ㅎ 적용 예시
 <img width="2560" height="2424" alt="SG4" src="https://github.com/user-attachments/assets/60605f87-725d-4de6-ba75-ebe411d738f7" />
 
+## 웹폰트로 사용
+### 1. HTML에 불러오기 (jsDelivr)
+
+```html
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/JinseoMyeon/SibalGothic@main/css/SibalGothic.css" />
+```
+
+### 2. CSS에 적용하기
+
+`@import`로 불러오거나, 위 `<link>` 태그를 넣은 뒤 `font-family`를 지정합니다.
+
+```css
+@import url("https://cdn.jsdelivr.net/gh/JinseoMyeon/SibalGothic@main/css/SibalGothic.css");
+```
+
+### 3. 내장 고정폭(Geist Mono) & 숫자 옵션
+
+별도 모노스페이스 폰트를 불러오지 않고 OpenType 속성이나 제공된 유틸리티 클래스(`.sibal-mono`, `.sibal-tnum`, `.sibal-zero`)로 바로 전환할 수 있습니다.
+
+```css
+/* Geist Mono 기반 고정폭 폰트 적용 */
+.mono {
+  font-feature-settings: "ss01" 1;
+}
+
+/* 통계·표·카운터에 고정폭 숫자(Tabular Figures) 적용 */
+.tabular {
+  font-feature-settings: "tnum" 1;
+}
+
+/* 숫자 0과 영문 O 구분 */
+.slashed-zero {
+  font-feature-settings: "zero" 1;
+}
+```
