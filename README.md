@@ -73,6 +73,6 @@
 
 시발고딕은 아래 오픈소스 서체들을 기반으로 제작되었습니다.
 
-* PyeojinGothic(펴진고딕) (https://github.com/pyeojin/PyeojinGothic) — 한글 기본 골격 (SIL OFL 1.1)
+* PyeojinGothic(펴진고딕) (https://github.com/Jihwan-Suh/PyeojinGothic) — 한글 기본 골격 (SIL OFL 1.1)
 * Geist (https://vercel.com/font) (`Geist Sans`, `Geist Mono`) — 영문·숫자 및 고정폭 글리프 (SIL OFL 1.1)
 
