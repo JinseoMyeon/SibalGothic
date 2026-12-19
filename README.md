@@ -1,9 +1,9 @@
 # 시발고딕 (SibalGothic)
 <img width="2560" height="1000" alt="SG1" src="https://github.com/user-attachments/assets/b9c7a6f1-ce03-411f-93e7-d4444a6ade2e" />
 
-<strong>시발고딕(始發고딕/SibalGothic)</strong>은 ssib.al(https://ssib.al) 을 위해 제작된 단정하고 미니멀한 산세리프 폰트입니다.
+<strong>시발고딕(始發고딕/SibalGothic)</strong>은 링크 단축 서비스 [ssib.al](https://ssib.al) 을 위해 제작된 단정하고 미니멀한 산세리프 폰트입니다.
 
-펴진고딕(https://github.com/Jihwan-Suh/PyeojinGothic) 의 한글 베이스에 가로꼭지 디자인을 적용하고, 영문·숫자는 Geist Sans(https://vercel.com/font) 를 조합해 UI와 단축 링크 환경에 최적화했습니다.
+[펴진고딕](https://github.com/Jihwan-Suh/PyeojinGothic) 의 한글 베이스에 가로꼭지 디자인을 적용하고, 영문·숫자는 [Geist Sans](https://vercel.com/font) 를 조합해 UI와 단축 링크 환경에 최적화했습니다.
 <br><br>
 
 ## 특징
@@ -64,7 +64,7 @@
 
 ## 라이선스
 
-시발고딕(SibalGothic)은 [SIL Open Font License 1.1](./LICENSE)을 따릅니다.
+시발고딕(SibalGothic)은 [SIL Open Font License 1.1](./LICENSE.txt)을 따릅니다.
 
 * **허용:** 개인·상업적 용도의 무료 사용, 웹폰트 및 소프트웨어 임베딩, 자유로운 수정 및 재배포(동일 라이선스 유지)
 * **제한:** 폰트 파일 자체의 단독 유료 판매, 수정된 파생 서체에 예약된 폰트 이름(`SibalGothic`) 사용
@@ -73,6 +73,6 @@
 
 시발고딕은 아래 오픈소스 서체들을 기반으로 제작되었습니다.
 
-* PyeojinGothic(펴진고딕) (https://github.com/Jihwan-Suh/PyeojinGothic) — 한글 기본 골격 (SIL OFL 1.1)
-* Geist (https://vercel.com/font) (`Geist Sans`, `Geist Mono`) — 영문·숫자 및 고정폭 글리프 (SIL OFL 1.1)
+* [펴진고딕(Pyeojin Gothic)](https://github.com/Jihwan-Suh/PyeojinGothic) — 한글 기본 골격 (SIL OFL 1.1)
+* [Geist](https://vercel.com/font) (`Geist Sans`, `Geist Mono`) — 영문·숫자 및 고정폭 글리프 (SIL OFL 1.1)
 
