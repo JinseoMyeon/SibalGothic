@@ -1,9 +1,9 @@
 # 시발고딕 (SibalGothic)
 <img width="2560" height="1000" alt="SG1" src="https://github.com/user-attachments/assets/b9c7a6f1-ce03-411f-93e7-d4444a6ade2e" />
 
-<strong>시발고딕(始發고딕/SibalGothic)</strong>은 링크 단축 서비스 [ssib.al](https://ssib.al) 을 위해 제작된 단정하고 미니멀한 산세리프 폰트입니다.
+<strong>시발고딕(始發고딕/SibalGothic)</strong>은 링크 단축 서비스 [ssib.al](https://ssib.al)을 위해 제작된 단정하고 미니멀한 산세리프 폰트입니다.
 
-[펴진고딕](https://github.com/Jihwan-Suh/PyeojinGothic) 의 한글 베이스에 가로꼭지 디자인을 적용하고, 영문·숫자는 [Geist Sans](https://vercel.com/font) 를 조합해 UI와 단축 링크 환경에 최적화했습니다.
+[펴진고딕](https://github.com/Jihwan-Suh/PyeojinGothic)의 한글 베이스에 가로꼭지 디자인을 적용하고, 영문·숫자는 [Geist Sans](https://vercel.com/font)를 조합해 UI와 단축 링크 환경에 최적화했습니다.
 <br><br>
 
 ## 특징
