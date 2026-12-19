@@ -18,8 +18,7 @@
 <br>
 
 ## 이미지로 보기
-
-<img width="2560" height="2888" alt="Sg2" src="https://github.com/user-attachments/assets/9892bc13-599a-47b6-a30d-d1c96f82d5d6" />
+<img width="2560" height="2888" alt="Sg2" src="https://github.com/user-attachments/assets/dc41d165-b2f0-4cf4-afa8-f8fe52f9aab2" />
 
 ## Weights 일람
 <img width="2560" height="2472" alt="SG3" src="https://github.com/user-attachments/assets/90be0095-be32-4f44-890c-4532cacdebd7" />
