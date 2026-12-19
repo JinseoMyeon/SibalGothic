@@ -14,7 +14,7 @@
   
 * **고정폭 전환 (`ss01`):** 단축 URL이나 코드처럼 `0O1Il` 구분이 필요한 영역에서 OpenType `ss01`을 켜면 영문·숫자가 고정폭(`Geist Mono`)으로 전환됩니다.
   
-* **7종 웨이트 지원:** `Light(300)`부터 `Black(900)`까지 7종의 굵기와 완성형 한글 11,172자 전체를 지원합니다. (KS X 1001 2,350자 외의 확장 한글은 `Pretendard`를 기반으로 합니다.)
+* **7종 웨이트 지원:** `Light(300)`부터 `Black(900)`까지 7종의 굵기와 완성형 한글 11,172자 전체를 지원합니다. (KS X 1001 2,350자 외의 확장 한글은 펴진고딕처럼 `Pretendard`를 기반으로 합니다.)
 <br>
 
 ## 이미지로 보기
@@ -61,3 +61,18 @@
   font-feature-settings: "zero" 1;
 }
 ```
+
+## 라이선스
+
+시발고딕(SibalGothic)은 [SIL Open Font License 1.1](./LICENSE)을 따릅니다.
+
+* **허용:** 개인·상업적 용도의 무료 사용, 웹폰트 및 소프트웨어 임베딩, 자유로운 수정 및 재배포(동일 라이선스 유지)
+* **제한:** 폰트 파일 자체의 단독 유료 판매, 수정된 파생 서체에 예약된 폰트 이름(`SibalGothic`) 사용
+
+### 기반 서체 및 출처
+
+시발고딕은 아래 오픈소스 서체들을 기반으로 제작되었습니다.
+
+* PyeojinGothic(펴진고딕) (https://github.com/pyeojin/PyeojinGothic) — 한글 기본 골격 (SIL OFL 1.1)
+* Geist (https://vercel.com/font) (`Geist Sans`, `Geist Mono`) — 영문·숫자 및 고정폭 글리프 (SIL OFL 1.1)
+
