@@ -27,13 +27,13 @@
 <img width="2560" height="2424" alt="SG4" src="https://github.com/user-attachments/assets/60605f87-725d-4de6-ba75-ebe411d738f7" />
 
 ## 웹폰트로 사용
-### 1. HTML에 불러오기 (jsDelivr)
+### 1. HTML
 
 ```html
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/JinseoMyeon/SibalGothic@main/css/SibalGothic.css" />
 ```
 
-### 2. CSS에 적용하기
+### 2. CSS
 
 `@import`로 불러오거나, 위 `<link>` 태그를 넣은 뒤 `font-family`를 지정합니다.
 
