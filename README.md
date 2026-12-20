@@ -30,7 +30,7 @@
 ### 1. HTML
 
 ```html
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/JinseoMyeon/SibalGothic@main/css/SibalGothic.css" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/JinseoMyeon/SibalGothic@v1/css/SibalGothic.css" />
 ```
 
 ### 2. CSS
@@ -38,7 +38,7 @@
 `@import`로 불러오거나, 위 `<link>` 태그를 넣은 뒤 `font-family`를 지정합니다.
 
 ```css
-@import url("https://cdn.jsdelivr.net/gh/JinseoMyeon/SibalGothic@main/css/SibalGothic.css");
+@import url("https://cdn.jsdelivr.net/gh/JinseoMyeon/SibalGothic@v1/css/SibalGothic.css");
 ```
 
 ### 3. 내장 고정폭(Geist Mono) & 숫자 옵션
